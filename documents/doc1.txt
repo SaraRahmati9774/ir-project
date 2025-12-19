@@ -1,0 +1,2 @@
+Information retrieval is a field of computer science that focuses on finding relevant documents from large collections of unstructured data.
+Search engines are one of the most common applications of information retrieval systems.

@@ -1,0 +1,2 @@
+Modern information retrieval systems use ranking models to estimate how relevant a document is to a user query.
+Popular models include TF-IDF and BM25, which are widely used in practice.
